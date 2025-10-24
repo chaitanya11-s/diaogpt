@@ -1,0 +1,9 @@
+python-dotenv
+flask
+flask_cors
+gunicorn==19.7.1
+transformers
+jsonify
+torch
+numpy
+python-dotenv
